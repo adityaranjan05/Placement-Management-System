@@ -1,0 +1,4 @@
+Student Registration
+Name: Aditya
+USN: 1DS25CS017
+Eligibility: Pending
