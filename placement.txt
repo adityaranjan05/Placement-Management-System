@@ -1,3 +1,5 @@
 Placement Application
-Status: Applied
-Incorrect eligibility rule
+Status: Shortlisted
+Eligibility validation enabled
+Application status tracking enabled
+Application form validation defect fixed
