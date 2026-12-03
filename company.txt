@@ -1,2 +1,2 @@
 Company Management
-Company: ABC Technologies
+Company: Google
