@@ -1,4 +1,4 @@
 Student Registration
-Name: Deeksha
+Name: Deekshu
 USN: 1DS25CS069
 Eligibility: Selected
