@@ -1,3 +1,4 @@
 Placement Application
 Status: Shortlisted
 Eligibility validation enabled
+Application status tracking enabled
